@@ -1,0 +1,895 @@
+<!DOCTYPE html>
+<html lang="ru" dir="ltr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Премиум-салон подологии и эстетики в Аягозе. Лечение вросшего ногтя, безопасный маникюр, педикюр, визаж. Онлайн-запись.">
+  <meta name="keywords" content="подология Аягоз, салон красоты Аягоз, маникюр Аягоз, педикюр Аягоз, вросший ноготь, ASEM PODO">
+  <meta name="author" content="ASEM PODO @ BEAUTY">
+  <meta name="robots" content="index, follow">
+
+  <!-- Open Graph / WhatsApp Preview -->
+  <meta property="og:title" content="ASEM PODO @ BEAUTY — забота о ваших стопах">
+  <meta property="og:description" content="Премиум-салон подологии в Аягозе. Лечение + эстетика. Онлайн-запись.">
+  <meta property="og:image" content="https://i.ibb.co.com/gZQQW7r5/716d96c5-6b25-463d-b55d-cf6c405360da.jpg">
+  <meta property="og:url" content="https://asem-podo.netlify.app">
+  <meta property="og:type" content="website">
+  <meta property="og:locale" content="ru_KZ">
+
+  <!-- Schema.org (для Google) -->
+  <script type="application/ld+json">
+  {
+    "@context": "https://schema.org",
+    "@type": "BeautySalon",
+    "name": "ASEM PODO @ BEAUTY",
+    "image": "https://i.ibb.co.com/gZQQW7r5/716d96c5-6b25-463d-b55d-cf6c405360da.jpg",
+    "description": "Премиум-салон подологии и эстетики в Аягозе",
+    "address": {
+      "@type": "PostalAddress",
+      "streetAddress": "ул. Актамберды, 23",
+      "addressLocality": "Аягоз",
+      "addressRegion": "ВКО",
+      "postalCode": "070400",
+      "addressCountry": "KZ"
+    },
+    "geo": {
+      "@type": "GeoCoordinates",
+      "latitude": 47.960688,
+      "longitude": 80.434617
+    },
+    "telephone": "+77771234567",
+    "openingHoursSpecification": [
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+        "opens": "10:00",
+        "closes": "20:00"
+      },
+      {
+        "@type": "OpeningHoursSpecification",
+        "dayOfWeek": ["Saturday"],
+        "opens": "10:00",
+        "closes": "18:00"
+      }
+    ],
+    "priceRange": "$$"
+  }
+  </script>
+
+  <title>ASEM PODO @ BEAUTY — подология и эстетика в Аягозе</title>
+  <!-- Favicon для всех устройств -->
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='85' font-size='90' font-family='Playfair Display, serif' font-weight='600' fill='%238a6d55'>A</text><circle cx='50' cy='50' r='48' fill='none' stroke='%23e8c9b0' stroke-width='4'/></svg>" type="image/svg+xml">
+  <link rel="icon" href="data:image/png;base64,iVBORw0KGgoAAAANSUhEUgAAACAAAAAgCAYAAABzenr0AAAACXBIWXMAAAsTAAALEwEAmpwYAAABJElEQVR4nO2XwU7CQBBGv1JLLYUWCqVQKKUgHjyY+P+/YDwYj3rwYDx4MJ70IB48aAIlUKDQlraUtpTdbBLT2NmZ3Znd0iY7k02abvvPm915MwskZVl+AJ6BP8dx/qqqet7n58AxcAK0gXfgFXjZVQGyLJsBHeASeAQegBtgcqACZFnWAU6Ba+B2X0D2A6oqy7IL4GofANkPqKoAa+ABmDvOfwLXQBuoOc5/Ai+Os23gruoc4B14rTqYZRkwA9rV32uABnAEPAKHwAHQdpxvAQ/AU9X5GnC3qwJkWdYE5sB51fEGcArcA5Oq8w3gDLgCzqvON4Fz4H5XBciy7BC4A86qjtYrQJZlJ8AT0Kk6Wr/8A5BlWQPoA8eqo/UKsAH6QNMxvwGsgSvgyHEeYAm8AUPH+SZwD3Qd5xtAHxg7zh8A947zB8Aj0HacHwLPQNNxfgS8AQeOY2PgfesDZFnWAJ6Bs6qjG+AWuKs6ugHuq45ugSfgvOroE/DoON8AnsBf5z8BXqo+YAz8bH2ALLsErlTn/wDfQGXX6nQhGgAAAABJRU5ErkJggg==" type="image/png" sizes="32x32">
+  <link rel="apple-touch-icon" href="data:image/png;base64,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...... (long base64 truncated for brevity)......" sizes="180x180">
+  <meta name="theme-color" content="#fdf9f6">
+  <!-- Шрифты -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:wght@400;500;600&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --primary-light: #fdf9f6;
+      --primary: #e8c9b0;
+      --primary-dark: #d1b095;
+      --accent: #8a6d55;
+      --accent-dark: #6e5543;
+      --text: #2d2d2d;
+      --text-light: #5a5a5a;
+      --shadow: 0 10px 30px rgba(138, 109, 85, 0.08);
+      --transition: all 0.4s cubic-bezier(0.16, 1, 0.3, 1);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+    }
+
+    body {
+      font-family: 'Montserrat', -apple-system, BlinkMacSystemFont, sans-serif;
+      line-height: 1.7;
+      color: var(--text);
+      background-color: var(--primary-light);
+      overflow-x: hidden;
+      scroll-behavior: smooth;
+    }
+
+    h1, h2, h3, h4 {
+      font-family: 'Playfair Display', serif;
+      font-weight: 600;
+      line-height: 1.2;
+      color: var(--accent);
+    }
+
+    h1 { font-size: 2.8rem; }
+    h2 { font-size: 2.1rem; margin: 3rem 0 1.5rem; }
+    h3 { font-size: 1.5rem; margin: 1.5rem 0 1rem; }
+    p { margin-bottom: 1rem; color: var(--text-light); }
+
+    .container {
+      width: 92%;
+      max-width: 1240px;
+      margin: 0 auto;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      gap: 0.5rem;
+      padding: 0.9rem 2rem;
+      border-radius: 50px;
+      font-weight: 600;
+      text-decoration: none;
+      font-size: 1.05rem;
+      cursor: pointer;
+      transition: var(--transition);
+      border: none;
+      justify-content: center;
+    }
+
+    .btn-primary {
+      background: var(--accent);
+      color: white;
+    }
+    .btn-primary:hover {
+      background: var(--accent-dark);
+      transform: translateY(-3px);
+      box-shadow: var(--shadow);
+    }
+
+    .btn-whatsapp {
+      background: #25D366;
+      color: white;
+    }
+    .btn-whatsapp:hover {
+      background: #128C7E;
+      transform: translateY(-3px);
+    }
+
+    section {
+      padding: 5rem 0;
+    }
+
+    header {
+      background: rgba(255, 255, 255, 0.95);
+      backdrop-filter: blur(10px);
+      position: sticky;
+      top: 0;
+      z-index: 1000;
+      box-shadow: 0 2px 15px rgba(0,0,0,0.05);
+    }
+
+    .navbar {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      padding: 1.2rem 0;
+    }
+
+    .logo {
+      font-family: 'Playfair Display', serif;
+      font-size: 1.8rem;
+      font-weight: 700;
+      color: var(--accent);
+      text-decoration: none;
+    }
+    .logo span { color: var(--primary-dark); }
+
+    .nav-actions {
+      display: flex;
+      gap: 1rem;
+      align-items: center;
+    }
+
+    .lang-switch {
+      background: none;
+      border: none;
+      font-size: 1rem;
+      font-weight: 500;
+      color: var(--accent);
+      cursor: pointer;
+      padding: 0.4rem 0.8rem;
+      border-radius: 20px;
+      transition: var(--transition);
+    }
+    .lang-switch:hover {
+      background: var(--primary);
+    }
+
+    .hero {
+      background: linear-gradient(135deg, #fdf9f6 0%, #f5ede3 100%);
+      padding: 4rem 0 3rem;
+      text-align: center;
+    }
+
+    .hero-content {
+      max-width: 1000px;
+      margin: 0 auto;
+    }
+
+    .hero-btns {
+      display: flex;
+      justify-content: center;
+      gap: 1rem;
+      flex-wrap: wrap;
+    }
+
+    .section-title {
+      text-align: center;
+      max-width: 700px;
+      margin: 0 auto 3.5rem;
+    }
+    .section-title h2 {
+      position: relative;
+      display: inline-block;
+    }
+    .section-title h2::after {
+      content: '';
+      position: absolute;
+      bottom: -10px;
+      left: 50%;
+      transform: translateX(-50%);
+      width: 60px;
+      height: 3px;
+      background: var(--accent);
+      border-radius: 3px;
+    }
+
+    .features-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(300px, 1fr));
+      gap: 2rem;
+    }
+
+    .feature-card {
+      background: white;
+      border-radius: 16px;
+      padding: 2.2rem 2rem;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+      position: relative;
+      overflow: hidden;
+    }
+
+    .feature-card::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      left: 0;
+      width: 6px;
+      height: 100%;
+      background: var(--accent);
+      transform: scaleY(0);
+      transform-origin: top;
+      transition: var(--transition);
+    }
+
+    .feature-card:hover {
+      transform: translateY(-8px);
+      box-shadow: 0 15px 40px rgba(138, 109, 85, 0.15);
+    }
+
+    .feature-card:hover::before {
+      transform: scaleY(1);
+    }
+
+    .feature-icon {
+      font-size: 2.2rem;
+      margin-bottom: 1.2rem;
+      color: var(--accent);
+    }
+
+    .services {
+      background: white;
+    }
+
+    .services-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+      gap: 1.8rem;
+    }
+
+    .service-card {
+      background: var(--primary-light);
+      border-radius: 14px;
+      overflow: hidden;
+      box-shadow: var(--shadow);
+      transition: var(--transition);
+    }
+
+    .service-card:hover {
+      transform: translateY(-6px);
+    }
+
+    .service-img {
+      height: 180px;
+      background: linear-gradient(135deg, #e8c9b0, #d1b095);
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 3rem;
+    }
+
+    .service-content {
+      padding: 1.6rem;
+    }
+
+    .service-content h3 {
+      margin-bottom: 0.8rem;
+    }
+
+    .price {
+      font-weight: 700;
+      color: var(--accent);
+      font-size: 1.1rem;
+    }
+
+    .map-section {
+      padding: 3rem 0;
+    }
+
+    .contact {
+      background: linear-gradient(135deg, var(--primary) 0%, #e0b8a0 100%);
+    }
+
+    .contact-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(320px, 1fr));
+      gap: 3rem;
+    }
+
+    .contact-info h3,
+    .contact-form h3 {
+      margin-bottom: 1.5rem;
+      font-size: 1.8rem;
+    }
+
+    .contact-detail {
+      display: flex;
+      gap: 1rem;
+      margin-bottom: 1.2rem;
+      align-items: flex-start;
+    }
+
+    .contact-icon {
+      flex-shrink: 0;
+      width: 40px;
+      height: 40px;
+      background: white;
+      border-radius: 50%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: var(--accent);
+      font-size: 1.2rem;
+    }
+
+    .contact-text h4 {
+      margin-bottom: 0.3rem;
+      color: var(--accent);
+    }
+
+    .form-group {
+      margin-bottom: 1.2rem;
+    }
+
+    .form-group label {
+      display: block;
+      margin-bottom: 0.5rem;
+      font-weight: 500;
+      color: var(--accent);
+    }
+
+    .form-control {
+      width: 100%;
+      padding: 0.9rem;
+      border: 1px solid #e0d5cc;
+      border-radius: 10px;
+      background: white;
+      font-family: inherit;
+      font-size: 1rem;
+      transition: var(--transition);
+    }
+
+    .form-control:focus {
+      outline: none;
+      border-color: var(--accent);
+      box-shadow: 0 0 0 3px rgba(138, 109, 85, 0.15);
+    }
+
+    textarea.form-control {
+      min-height: 140px;
+      resize: vertical;
+    }
+
+    .submit-btn {
+      width: 100%;
+      padding: 1.1rem;
+      font-size: 1.1rem;
+    }
+
+    #formStatus {
+      text-align: center;
+      min-height: 1.5em;
+      margin-top: 0.8rem;
+      font-weight: 500;
+    }
+
+    footer {
+      background: var(--accent);
+      color: white;
+      padding: 3rem 0 2rem;
+    }
+
+    .footer-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 2rem;
+      margin-bottom: 2rem;
+    }
+
+    .footer-col h4 {
+      font-size: 1.4rem;
+      margin-bottom: 1.2rem;
+      position: relative;
+    }
+
+    .footer-col h4::after {
+      content: '';
+      position: absolute;
+      bottom: -8px;
+      left: 0;
+      width: 40px;
+      height: 2px;
+      background: var(--primary);
+    }
+
+    .footer-links {
+      list-style: none;
+    }
+
+    .footer-links li {
+      margin-bottom: 0.7rem;
+    }
+
+    .footer-links a {
+      color: #e8d5c9;
+      text-decoration: none;
+      transition: var(--transition);
+    }
+
+    .footer-links a:hover {
+      color: white;
+      padding-left: 4px;
+    }
+
+    .copyright {
+      text-align: center;
+      padding-top: 2rem;
+      border-top: 1px solid rgba(255,255,255,0.1);
+      font-size: 0.95rem;
+      color: #e8d5c9;
+    }
+
+    .fade-up {
+      opacity: 0;
+      transform: translateY(30px);
+      transition: opacity 0.6s ease, transform 0.6s ease;
+    }
+
+    .fade-up.appear {
+      opacity: 1;
+      transform: translateY(0);
+    }
+
+    @media (max-width: 768px) {
+      h1 { font-size: 2.2rem; }
+      h2 { font-size: 1.8rem; }
+      .hero { padding: 3rem 0 2rem; }
+      .hero h1 { font-size: 2.4rem; }
+      .navbar { flex-direction: column; gap: 1rem; }
+      .hero-btns { flex-direction: column; align-items: center; }
+      .btn { width: 100%; max-width: 320px; }
+    }
+
+    @media (max-width: 480px) {
+      h1 { font-size: 2rem; }
+      section { padding: 3.5rem 0; }
+    }
+  </style>
+</head>
+<body>
+  <!-- Header -->
+  <header>
+    <div class="container">
+      <nav class="navbar">
+        <a href="/" class="logo">ASEM <span>PODO</span> @ BEAUTY</a>
+        <div class="nav-actions">
+          <button id="langSwitch" class="lang-switch" aria-label="Сменить язык">РУ</button>
+          <a href="#book" class="btn btn-primary" data-ru="Записаться" data-kk="Кезекке жазылу">Записаться</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <!-- Hero — БЕЗ фотки фасада -->
+  <section class="hero fade-up">
+    <div class="container">
+      <div class="hero-content">
+        <h1 data-ru="Здоровые стопы — основа уверенности и легкости" 
+            data-kk="Денсаулыққа зейін — әдемілік негізі">Здоровые стопы — основа уверенности и легкости</h1>
+        <p data-ru="Премиум-салон подологии и эстетики в Аягозе. Мы находимся в помещении «Оптика» — ищите вывеску ASEM PODO." 
+           data-kk="Аяғоздағы премиум подология және эстетика салоны. Біз «Оптика» үйінде орналасқанбыз — ASEM PODO таңбасын іздеңіз.">Премиум-салон подологии и эстетики в Аягозе. Мы находимся в помещении «Оптика» — ищите вывеску ASEM PODO.</p>
+
+        <div class="hero-btns">
+          <a href="https://wa.me/77771234567?text=Здравствуйте!%20Хочу%20записаться%20в%20ASEM%20PODO" 
+             class="btn btn-whatsapp" data-ru="💬 Написать в WhatsApp" data-kk="💬 WhatsApp-қа хабар жіберу">
+            💬 Написать в WhatsApp
+          </a>
+          <a href="#services" class="btn btn-primary" data-ru="Наши услуги" data-kk="Қызметтеріміз">Наши услуги</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2 data-ru="Почему выбирают нас" data-kk="Бізді неге таңдайды">Почему выбирают нас</h2>
+        <p data-ru="Мы сочетаем медицинскую экспертизу, премиум-уход и искреннюю заботу" 
+           data-kk="Біз медициналық сарапшылдық, премиум күтім және шынайы қамқорлықты ұштастырамыз">Мы сочетаем медицинскую экспертизу, премиум-уход и искреннюю заботу</p>
+      </div>
+      <div class="features-grid">
+        <div class="feature-card">
+          <div class="feature-icon">🩺</div>
+          <h3 data-ru="Медицинский подход" data-kk="Медициналық тәсіл">Медицинский подход</h3>
+          <p data-ru="Каждая процедура начинается с диагностики. Мы не просто «делаем ногти» — мы лечим причину." 
+             data-kk="Әрбір процедура диагноз қоюдан басталады. Біз тек «тырнақ жасамаймыз» — себебін емдейміз.">Каждая процедура начинается с диагностики. Мы не просто «делаем ногти» — мы лечим причину.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">💅</div>
+          <h3 data-ru="Премиум-эстетика" data-kk="Премиум-эстетика">Премиум-эстетика</h3>
+          <p data-ru="Только проверенные гипоаллергенные материалы: CND, OPI, Gehwol, Scholl." 
+             data-kk="Тек тексерілген гипоаллерген материалдар: CND, OPI, Gehwol, Scholl.">Только проверенные гипоаллергенные материалы: CND, OPI, Gehwol, Scholl.</p>
+        </div>
+        <div class="feature-card">
+          <div class="feature-icon">🔒</div>
+          <h3 data-ru="Конфиденциальность" data-kk="Құпиялылық">Конфиденциальность</h3>
+          <p data-ru="Индивидуальный кабинет, отсутствие очередей, уважение к вашему времени и личным границам." 
+             data-kk="Жеке кабинет, кезек күтпейсіз, уақытыңызға және жеке шекараларыңызға құрмет.">Индивидуальный кабинет, отсутствие очередей, уважение к вашему времени и личным границам.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services -->
+  <section id="services" class="services fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2 data-ru="Наши услуги" data-kk="Қызметтеріміз">Наши услуги</h2>
+        <p data-ru="Цены указаны за базовую процедуру. Точная стоимость — после консультации." 
+           data-kk="Бағалар негізгі процедура үшін көрсетілген. Нақты құны — кеңеске кейін.">Цены указаны за базовую процедуру. Точная стоимость — после консультации.</p>
+      </div>
+      <div class="services-grid">
+        <div class="service-card">
+          <div class="service-img">👣</div>
+          <div class="service-content">
+            <h3 data-ru="Медицинская подология" data-kk="Медициналық подология">Медицинская подология</h3>
+            <p data-ru="Лечение вросшего ногтя, трещин, грибка, мозолей, птеригии. Без боли, с гарантией." 
+               data-kk="Тырнақтың ішке өсуі, жаралар, саңырауқұлақ, мозольдар, птеригияны емдеу. Ауырсынбай, кепілдікпен.">Лечение вросшего ногтя, трещин, грибка, мозолей, птеригии. Без боли, с гарантией.</p>
+            <div class="price" data-ru="от 8 000 ₸" data-kk="8 000 ₸-ден бастап">от 8 000 ₸</div>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img">💅</div>
+          <div class="service-content">
+            <h3 data-ru="Эстетический маникюр" data-kk="Эстетикалық маникюр">Эстетический маникюр</h3>
+            <p data-ru="Безобидная обработка кутикулы, укрепление, покрытие гель-лаком." 
+               data-kk="Кутикулаға зиянсыз өңдеу, беріктеу, гель-лакпен қаптау.">Безобидная обработка кутикулы, укрепление, покрытие гель-лаком.</p>
+            <div class="price" data-ru="от 5 500 ₸" data-kk="5 500 ₸-ден бастап">от 5 500 ₸</div>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img">🦶</div>
+          <div class="service-content">
+            <h3 data-ru="Педикюр премиум" data-kk="Педикюр премиум">Педикюр премиум</h3>
+            <p data-ru="Глубокий уход: пилинг, массаж, аппаратная обработка, покрытие." 
+               data-kk="Терең күтім: пилинг, массаж, аппаратты өңдеу, қаптау.">Глубокий уход: пилинг, массаж, аппаратная обработка, покрытие.</p>
+            <div class="price" data-ru="от 7 000 ₸" data-kk="7 000 ₸-ден бастап">от 7 000 ₸</div>
+          </div>
+        </div>
+        <div class="service-card">
+          <div class="service-img">💄</div>
+          <div class="service-content">
+            <h3 data-ru="Визаж под ключ" data-kk="Макияж \"барлығы бірлікте\"">Визаж под ключ</h3>
+            <p data-ru="Натуральный, деловой, вечерний макияж. С учётом типа кожи и возраста." 
+               data-kk="Табиғи, кәсіби, кешкі макияж. Тері типіне және жасқа сәйкес.">Натуральный, деловой, вечерний макияж. С учётом типа кожи и возраста.</p>
+            <div class="price" data-ru="от 6 000 ₸" data-kk="6 000 ₸-ден бастап">от 6 000 ₸</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Map -->
+  <section class="map-section fade-up">
+    <div class="container">
+      <div class="section-title">
+        <h2 data-ru="Как нас найти" data-kk="Бізді қалай табуға болады">Как нас найти</h2>
+        <p data-ru="г. Аягоз, ул. Актамберды, 23 — 1 этаж, в помещении «Оптика»" 
+           data-kk="Аяғоз қ., Актамберды к-сі, 23 — 1-қабат, «Оптика» үйінде">
+          г. Аягоз, ул. Актамберды, 23 — 1 этаж, в помещении «Оптика»
+        </p>
+      </div>
+
+      <div style="background:white; border-radius:16px; padding:1.5rem; text-align:center; box-shadow:var(--shadow); margin-bottom:2rem;">
+        <img 
+          src="https://static-maps.yandex.ru/1.x/?lang=ru_RU&ll=80.434617,47.960688&size=600,400&z=16&l=map&pt=80.434617,47.960688,pm2dbl"
+          alt="Карта Аягоз, ул. Актамберды, 23"
+          style="width:100%; max-width:600px; border-radius:12px; margin:0 auto;"
+          loading="lazy">
+        <p style="margin-top:1rem; font-size:0.95rem; color:var(--text-light);">
+          📍 Точка — точно ваш адрес в Аягозе (по координатам 47.960688, 80.434617)
+        </p>
+      </div>
+
+      <div style="text-align:center;">
+        <a href="https://2gis.kz/ayagoz/directions/to/80.434617,47.960688/tab/transport" 
+           target="_blank" 
+           class="btn btn-primary" 
+           style="background:#2c8c49;">
+          🗺️ Проложить маршрут в 2ГИС (Аягоз)
+        </a>
+        <p style="margin-top:0.8rem; font-size:0.9rem; color:#666;">
+          💡 2ГИС — самый точный сервис для Аягоза. Откроется с вашим адресом и возможностью проложить маршрут на авто, пешком или транспортом.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section id="book" class="contact fade-up">
+    <div class="container">
+      <div class="contact-grid">
+        <div class="contact-info">
+          <h3 data-ru="Свяжитесь с нами" data-kk="Бізге хабарласыңыз">Свяжитесь с нами</h3>
+          
+          <div class="contact-detail">
+            <div class="contact-icon">📍</div>
+            <div class="contact-text">
+              <h4 data-ru="Адрес" data-kk="Мекен-жайы">Адрес</h4>
+              <p>г. Аягоз, ул. Актамберды, 23<br>1 этаж, в помещении «Оптика»</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-icon">🕒</div>
+            <div class="contact-text">
+              <h4 data-ru="Режим работы" data-kk="Жұмыс уақыты">Режим работы</h4>
+              <p>Пн–Пт: 10:00–20:00<br>Сб: 10:00–18:00<br>Вс: выходной</p>
+            </div>
+          </div>
+
+          <div class="contact-detail">
+            <div class="contact-icon">📱</div>
+            <div class="contact-text">
+              <h4 data-ru="Запись онлайн" data-kk="Онлайн-тіркелу">Запись онлайн</h4>
+              <p>
+                <a href="https://t.me/asem_podo_bot?start=book" 
+                   target="_blank" 
+                   style="color:white; text-decoration:underline; font-weight:600;"
+                   data-ru="Начать в Telegram" 
+                   data-kk="Telegram-де бастау">
+                  @asem_podo_bot
+                </a>
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div class="contact-form">
+          <h3 data-ru="Оставить заявку" data-kk="Өтініш қалдыру">Оставить заявку</h3>
+          <form id="contactForm">
+            <div class="form-group">
+              <label for="name" data-ru="Ваше имя *" data-kk="Атыңыз *">Ваше имя *</label>
+              <input type="text" id="name" class="form-control" required placeholder="Асель">
+            </div>
+            <div class="form-group">
+              <label for="phone" data-ru="Телефон *" data-kk="Телефон *">Телефон *</label>
+              <input type="tel" id="phone" class="form-control" required placeholder="+7 777 123 45 67">
+            </div>
+            <div class="form-group">
+              <label for="service" data-ru="Интересует" data-kk="Қызығушылық тудырды">Интересует</label>
+              <select id="service" class="form-control">
+                <option value="" data-ru="Выберите услугу" data-kk="Қызметті таңдаңыз">Выберите услугу</option>
+                <option data-ru="Медицинская подология" data-kk="Медициналық подология">Медицинская подология</option>
+                <option data-ru="Эстетический маникюр" data-kk="Эстетикалық маникюр">Эстетический маникюр</option>
+                <option>Педикюр премиум</option>
+                <option>Визаж</option>
+                <option data-ru="Консультация" data-kk="Кеңес">Консультация</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label for="message" data-ru="Комментарий" data-kk="Пікір">Комментарий</label>
+              <textarea id="message" class="form-control" placeholder="Например: беспокоит боль в стопе, нужна запись на завтра"></textarea>
+            </div>
+            <button type="submit" class="btn btn-primary submit-btn" data-ru="Отправить заявку" data-kk="Өтінішті жіберу">Отправить заявку</button>
+            <p id="formStatus"></p>
+          </form>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col">
+          <h4 data-ru="ASEM PODO @ BEAUTY" data-kk="ASEM PODO @ BEAUTY">ASEM PODO @ BEAUTY</h4>
+          <p data-ru="Премиум-салон подологии и эстетики в Аягозе с 2023 года. Здоровье в каждой детали." 
+             data-kk="2023 жылдан бері Аяғоздағы премиум подология мен эстетика салоны. Әрбір детальда денсаулық.">Премиум-салон подологии и эстетики в Аягозе с 2023 года. Здоровье в каждой детали.</p>
+        </div>
+        <div class="footer-col">
+          <h4 data-ru="Услуги" data-kk="Қызметтер">Услуги</h4>
+          <ul class="footer-links">
+            <li><a href="#services" data-ru="Медицинская подология" data-kk="Медициналық подология">Медицинская подология</a></li>
+            <li><a href="#services" data-ru="Эстетический маникюр" data-kk="Эстетикалық маникюр">Эстетический маникюр</a></li>
+            <li><a href="#services" data-ru="Педикюр премиум" data-kk="Педикюр премиум">Педикюр премиум</a></li>
+            <li><a href="#services" data-ru="Визаж" data-kk="Макияж">Визаж</a></li>
+          </ul>
+        </div>
+        <div class="footer-col">
+          <h4 data-ru="Контакты" data-kk="Байланыс">Контакты</h4>
+          <ul class="footer-links">
+            <li>📱 +7 777 123 45 67</li>
+            <li>📧 asem.podo@beauty.kz</li>
+            <li>📍 Аягоз, ул. Актамберды, 23</li>
+          </ul>
+        </div>
+      </div>
+      <div class="copyright">
+        <p>&copy; 2023–2025 ASEM PODO @ BEAUTY. Все права защищены.</p>
+        <p>Создано с ❤️ для жителей Аягоза и ВКО</p>
+      </div>
+    </div>
+  </footer>
+
+  <script>
+    const translations = {
+      ru: {
+        'РУ': 'ҚҚ',
+        'Записаться': 'Кезекке жазылу',
+        '💬 Написать в WhatsApp': '💬 WhatsApp-қа хабар жіберу',
+        'Наши услуги': 'Қызметтеріміз',
+        'Почему выбирают нас': 'Бізді неге таңдайды',
+        'Мы сочетаем медицинскую экспертизу, премиум-уход и искреннюю заботу': 'Біз медициналық сарапшылдық, премиум күтім және шынайы қамқорлықты ұштастырамыз',
+        'Медицинский подход': 'Медициналық тәсіл',
+        'Медицинская подология': 'Медициналық подология',
+        'Премиум-эстетика': 'Премиум-эстетика',
+        'Конфиденциальность': 'Құпиялылық',
+        'Наши услуги': 'Қызметтеріміз',
+        'Цены указаны за базовую процедуру. Точная стоимость — после консультации.': 'Бағалар негізгі процедура үшін көрсетілген. Нақты құны — кеңеске кейін.',
+        'Эстетический маникюр': 'Эстетикалық маникюр',
+        'Педикюр премиум': 'Педикюр премиум',
+        'Визаж под ключ': 'Макияж "барлығы бірлікте"',
+        'Как нас найти': 'Бізді қалай табуға болады',
+        'Проложить маршрут в 2ГИС (Аягоз)': '2ГИС-те маршрут құру (Аяғоз)',
+        'Свяжитесь с нами': 'Бізге хабарласыңыз',
+        'Адрес': 'Мекен-жайы',
+        'Режим работы': 'Жұмыс уақыты',
+        'Запись онлайн': 'Онлайн-тіркелу',
+        'Начать в Telegram': 'Telegram-де бастау',
+        'Оставить заявку': 'Өтініш қалдыру',
+        'Ваше имя *': 'Атыңыз *',
+        'Телефон *': 'Телефон *',
+        'Интересует': 'Қызығушылық тудырды',
+        'Выберите услугу': 'Қызметті таңдаңыз',
+        'Комментарий': 'Пікір',
+        'Отправить заявку': 'Өтінішті жіберу',
+        'ASEM PODO @ BEAUTY': 'ASEM PODO @ BEAUTY',
+        'Премиум-салон подологии и эстетики в Аягозе с 2023 года. Здоровье в каждой детали.': '2023 жылдан бері Аяғоздағы премиум подология мен эстетика салоны. Әрбір детальда денсаулық.',
+        'Услуги': 'Қызметтер',
+        'Контакты': 'Байланыс',
+        'Создано с ❤️ для жителей Аягоза и ВКО': 'Аяғоз және ВКО тұрғындары үшін ❤️ жасалған'
+      }
+    };
+
+    let currentLang = 'ru';
+    const langSwitchBtn = document.getElementById('langSwitch');
+
+    function switchLanguage() {
+      currentLang = currentLang === 'ru' ? 'kk' : 'ru';
+      langSwitchBtn.textContent = currentLang === 'ru' ? 'ҚҚ' : 'РУ';
+      
+      document.querySelectorAll('[data-ru]').forEach(el => {
+        const key = el.getAttribute('data-ru');
+        const kk = translations.ru[key] || key;
+        el.textContent = currentLang === 'ru' ? key : kk;
+        
+        if (el.tagName === 'A' && el.href.includes('wa.me')) {
+          const text = currentLang === 'ru' 
+            ? 'Здравствуйте!%20Хочу%20записаться%20в%20ASEM%20PODO' 
+            : 'Сәлеметсіз бе!%20ASEM%20PODO%20@%20BEAUTY-ге%20тіркелгім%20келеді';
+          el.href = `https://wa.me/77771234567?text=${text}`;
+        }
+      });
+    }
+
+    langSwitchBtn.addEventListener('click', switchLanguage);
+
+    const observer = new IntersectionObserver((entries) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('appear');
+        }
+      });
+    }, { threshold: 0.1 });
+
+    document.querySelectorAll('.fade-up').forEach(el => {
+      observer.observe(el);
+    });
+
+    document.getElementById('contactForm').addEventListener('submit', async function(e) {
+      e.preventDefault();
+      
+      const status = document.getElementById('formStatus');
+      status.textContent = currentLang === 'ru' ? '📨 Отправка...' : '📨 Жіберілуде...';
+      status.style.color = '#8a6d55';
+
+      const BOT_TOKEN = 'ВАШ_TELEGRAM_BOT_TOKEN';
+      const CHAT_ID = 'ВАШ_TELEGRAM_CHAT_ID';
+
+      const name = document.getElementById('name').value;
+      const phone = document.getElementById('phone').value;
+      const service = document.getElementById('service').value || '—';
+      const msg = document.getElementById('message').value || '—';
+
+      const text = currentLang === 'ru' 
+        ? `🆕 *Новая заявка*\n👤 ${name}\n📱 ${phone}\n💅 ${service}\n📝 ${msg}`
+        : `🆕 *Жаңа өтініш*\n👤 ${name}\n📱 ${phone}\n💅 ${service}\n📝 ${msg}`;
+
+      try {
+        const res = await fetch(`https://api.telegram.org/bot${BOT_TOKEN}/sendMessage`, {
+          method: 'POST',
+          headers: { 'Content-Type': 'application/json' },
+          body: JSON.stringify({ chat_id: CHAT_ID, text, parse_mode: 'Markdown' })
+        });
+
+        if (res.ok) {
+          status.textContent = currentLang === 'ru' 
+            ? '✅ Заявка отправлена! Ждите звонка.' 
+            : '✅ Өтініш жіберілді! Хабарласамыз.';
+          status.style.color = '#4CAF50';
+          this.reset();
+        } else throw new Error();
+      } catch (e) {
+        status.innerHTML = currentLang === 'ru' 
+          ? '❌ Ошибка. Попробуйте WhatsApp →' 
+          : '❌ Қате. WhatsApp арқылы хабарласыңыз →';
+        status.style.color = '#f44336';
+      }
+    });
+
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function (e) {
+        e.preventDefault();
+        const target = document.querySelector(this.getAttribute('href'));
+        if (target) {
+          const offset = 80;
+          const elementPosition = target.getBoundingClientRect().top;
+          const offsetPosition = elementPosition + window.pageYOffset - offset;
+
+          window.scrollTo({
+            top: offsetPosition,
+            behavior: 'smooth'
+          });
+        }
+      });
+    });
+  </script>
+</body>
+</html>
